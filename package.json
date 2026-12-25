@@ -1,0 +1,17 @@
+{
+  "name": "digital-twin-simulation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Physics-informed thermal, load, vibration, and energy simulator with fault injection & RUL prediction.",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "license": "MIT",
+  "author": "Gagan Sai Sarva Bhowma <bhowma.y@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bhowmay-tech/digital-twin-simulation.git"
+  }
+}

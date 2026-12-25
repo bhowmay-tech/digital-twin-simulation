@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import { simulateTwin } from '../src/engine.mjs';
+test('detects overheat fault and lowers health index', () => { const norm = simulateTwin({ steps: 20, fault: 'none' }); const hot = simulateTwin({ steps: 20, fault: 'overheat' }); assert.ok(hot.latest.tempC > norm.latest.tempC); assert.ok(hot.latest.health < norm.latest.health); });

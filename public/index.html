@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Digital Twin Simulation Platform — BHOWMAVERSE</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">MAJOR 10 · Cyber-Physical Systems</div>
+        <h1>Digital Twin Simulation Platform</h1>
+        <p class="subtitle">Thermal/vibration differential twin with fault injection and predictive RUL.</p>
+      </div>
+      <span class="badge">● LOCAL ENGINE READY</span>
+    </header>
+    
+        <section class="card" style="margin-bottom:18px"><div class="grid-3"><div><label>Load (%)</label><input id="load" type="range" min="20" max="100" value="65" /></div><div><label>Inject Fault</label><select id="fault"><option value="none">Nominal Operation</option><option value="overheat">Cooling Overheat</option><option value="bearing_wear">Bearing Wear</option><option value="load_spike">Power Load Spike</option></select></div><div style="display:flex;align-items:flex-end"><button id="btn" style="width:100%">Run Digital Twin</button></div></div></section>
+        <div class="grid-3" style="margin-bottom:18px"><div class="kpi"><div class="val" id="tmp">—</div><div class="lbl">Core Temp (°C)</div></div><div class="kpi"><div class="val" id="hlt">—</div><div class="lbl">Health Index</div></div><div class="kpi"><div class="val" id="rul">—</div><div class="lbl">Est. RUL (hrs)</div></div></div>
+        <section class="card"><h2>Thermal & Health Telemetry</h2><svg id="chart" viewBox="0 0 800 260" style="width:100%;height:auto;background:#070a0f;border:1px solid var(--line);border-radius:10px"></svg><div id="al" class="pill" style="margin-top:10px"></div></section>
+      
+    <footer class="footer">
+      <span>BHOWMAVERSE · digital-twin-simulation</span>
+      <span>MIT © 2026 Gagan Sai Sarva Bhowma</span>
+    </footer>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
